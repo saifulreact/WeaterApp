@@ -1,19 +1,123 @@
-body{
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* =========== common css part start ============== */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+
+}
+
+body {
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
+    background-image: url(../images/body.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
 
 }
-.main_div{
-    width: 300px;
-    height: 250px;
-    background: #B0FFFA;
-    border: 3px solid black;
+:root{
+    --font-overpass:"overpass", sans-serif;
 }
 
-.input_aprt{
-    width: 250px;
-    height: 50px;
-    background: #00F7FF;
+/* =========== common css part end ============== */
+/* =========== body_part css part start ============== */
+.main_div {
+    background: #4A91FF;
+    width: 383px;
+  
+    border-radius: 8px;
+
+
+    padding: 52px 31px;
+
 }
+
+.nav_abr_part_start {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+
+}
+
+.logo_col {
+    display: flex;
+    gap: 10px;
+    align-content: center;
+
+}
+
+.bodY_icon_aprt_satart img{
+    width: 100%;
+}
+.bodY_icon_aprt_satart{
+    padding-top: 165px;
+}
+.bodY_bottom{
+    width: 353px;
+    height: 332px;
+    background: lch(100% 0.01 296.81 / 0.858);
+    border-radius: 20px;
+    padding-top: 17px;
+    padding-bottom: 36px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.bodY_bottom p{
+    text-align:center;
+    font-family:var(--font-overpass) ;
+    font-size: 18px;
+    font-weight: 400;
+    color: #000000;
+}
+.degree_part h1{
+    font-size: 100px;
+    font-family: var(--font-overpass);
+    font-weight: 400;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.Cloud h2{
+    font-size: 24px;
+    font-family: var(--font-overpass);
+    font-weight: bold;
+    text-align: center;
+}
+.line{
+    width: 5px;
+    height: 21px;
+    background: #000000;
+}
+.line_btm{
+      width: 5px;
+    height: 21px;
+    background: #000000;
+
+}
+ 
+
+/* =========== body_part css part end ============== */
+/* =========== common css part start ============== */
+/* =========== common css part end ============== */
+/* =========== common css part start ============== */
+/* =========== common css part end ============== */
+/* =========== common css part start ============== */
+/* =========== common css part end ============== */
+/* =========== common css part start ============== */
+/* =========== common css part end ============== */
